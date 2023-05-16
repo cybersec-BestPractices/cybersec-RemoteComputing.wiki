@@ -3,16 +3,12 @@
 # References:
 
   * "Router Security", by Michael Horowitz
-
         https://routersecurity.org
-
         Accessed: May 2023 -- Last updated: May 2023
-
 
   * "A Defensive Computing Checklist", by Michael Horowitz
         https://defensivecomputingchecklist.com
         Accessed: May 2023 -- Last updated: May 2023
-
 
   * "Mozilla Fundamentals",
         https://infosec.mozilla.org/fundamentals/

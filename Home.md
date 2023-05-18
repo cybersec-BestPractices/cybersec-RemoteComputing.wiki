@@ -6,8 +6,8 @@ Feel free to suggest your favourite topics or recommendations about cybersecurit
 
 ***
 
-* [billboard with references and links](cybersec-Billboard)
+* [Billboard containing references and links to further resources](cybersec-Billboard)
 
-*
+* [Links to training resources](Training-Resources)
 
 ***

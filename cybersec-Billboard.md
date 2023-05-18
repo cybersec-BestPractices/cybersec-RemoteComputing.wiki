@@ -1,6 +1,6 @@
 ***
 
-# References:
+# References
 
   * "Router Security", by Michael Horowitz
         https://routersecurity.org

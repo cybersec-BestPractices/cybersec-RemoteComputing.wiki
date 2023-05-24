@@ -9,6 +9,10 @@ Presentations, lectures and recordings accessible from the following links:
 | Securing File Access Permissions on Linux (SCMP283) |  https://scinet.courses/1295  |
 | SSH Keys Drop-in Session (SCMP110)                  |  https://scinet.courses/1205  |
 
+| Presentation |  Link                                   |
+|--------------|-----------------------------------------|
+| Multi-Factor Authentication  |  https://www.youtube.com/watch?v=gFI5QlAEcnE  |
+| Exploring Self-Hosted Password Managers  |  TBA  |
 
 
 ### Related Topics

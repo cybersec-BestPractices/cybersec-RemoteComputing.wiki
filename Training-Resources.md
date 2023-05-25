@@ -11,7 +11,7 @@ Presentations, lectures and recordings accessible from the following links:
 
 | Presentation |  Links                                   |  Topics  |
 |--------------|------------------------------------------|----------|
-| [Multi-Factor Authentication](https://www.computeontario.ca/training-colloquia/multi-factor-authentication)  |  https://youtu.be/gFI5QlAEcnE  | MFA/2FA/factors definitions; disconnected/connected tokens, inherent; relevance and applications; use-cases  |
+| [Multi-Factor Authentication](https://www.computeontario.ca/training-colloquia/multi-factor-authentication)  |  https://youtu.be/gFI5QlAEcnE  | MFA/2FA/factors definitions; disconnected/connected tokens, inherent; relevance and applications; use-cases; Duo, PrivacyIdea, GoogleAuthenticator  |
 | [Exploring Self-Hosted Password Managers]()  |  https://youtu.be/-y48LsyJCdU  |  Discussion over a variety of options for storing passwords  |
 
 

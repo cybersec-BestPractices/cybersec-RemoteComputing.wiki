@@ -7,12 +7,12 @@ Presentations, lectures and recordings accessible from the following links:
 |----------|---------------------------------------------|
 | Enable your research with Cybersecurity (SCMP183)    |  https://scinet.courses/1245  |
 | Securing File Access Permissions on Linux (SCMP283)  |  https://scinet.courses/1295  |
-| SSH Keys Drop-in Session (SCMP110) -                 |  https://scinet.courses/1205  |
+| SSH Keys Drop-in Session (SCMP110)                   |  https://scinet.courses/1205  |
 
 | Presentation |  Links                                   |  Topics  |
 |--------------|------------------------------------------|----------|
 | [Multi-Factor Authentication](https://www.computeontario.ca/training-colloquia/multi-factor-authentication) - Mar. 2023  |  https://youtu.be/gFI5QlAEcnE  | MFA/2FA/factors definitions; disconnected/connected tokens, inherent; relevance and applications; use-cases; Duo, PrivacyIdea, GoogleAuthenticator  |
-| [Exploring Self-Hosted Password Managers]() - May 2023  |  https://youtu.be/-y48LsyJCdU  |  Discussion over a variety of options for storing passwords  |
+| [Exploring Self-Hosted Password Managers]() - May 2023  |  https://youtu.be/-y48LsyJCdU  |  Discussion over a variety of options for storing passwords (password managers)  |
 
 
 ### Related Topics

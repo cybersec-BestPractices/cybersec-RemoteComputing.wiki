@@ -5,14 +5,14 @@ Presentations, lectures and recordings accessible from the following links:
 
 |  Course  |  Link                                       |
 |----------|---------------------------------------------|
-| Enable your research with Cybersecurity! (SCMP183)  |  https://scinet.courses/1245  |
+| Enable your research with Cybersecurity (SCMP183)   |  https://scinet.courses/1245  |
 | Securing File Access Permissions on Linux (SCMP283) |  https://scinet.courses/1295  |
 | SSH Keys Drop-in Session (SCMP110)                  |  https://scinet.courses/1205  |
 
-| Presentation |  Link                                   |
-|--------------|-----------------------------------------|
-| Multi-Factor Authentication  |  https://www.youtube.com/watch?v=gFI5QlAEcnE  |
-| Exploring Self-Hosted Password Managers  |  TBA  |
+| Presentation |  Links                                   |  Topics  |
+|--------------|------------------------------------------|----------|
+| [Multi-Factor Authentication](https://www.computeontario.ca/training-colloquia/multi-factor-authentication)  |  https://youtu.be/gFI5QlAEcnE  | MFA/2FA/factors definitions, disconnected/connected tokens, inherent, |
+| [Exploring Self-Hosted Password Managers]()  |  https://youtu.be/-y48LsyJCdU  |  Discussion over a variety of options for storing passwords  |
 
 
 ### Related Topics

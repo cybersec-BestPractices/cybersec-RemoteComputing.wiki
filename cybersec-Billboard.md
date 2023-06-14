@@ -14,6 +14,15 @@
         https://infosec.mozilla.org/fundamentals/
         Accessed: May 2023
 
+
+## Quantum Security
+
+  * "Impact of Quantum", SECCON 2022/Cisco
+    https://www.cisco.com/c/dam/global/en_uk/products/security/seccon/sam-samuel.pdf
+
+  * "Security and Trust in a post-quantum computing world", Cisco
+    https://www.cisco.com/c/dam/en_us/about/doing_business/trust-center/docs/post-quantum-trust-anchors-wp.pdf
+
 ***
 
 # Training and Education Resources

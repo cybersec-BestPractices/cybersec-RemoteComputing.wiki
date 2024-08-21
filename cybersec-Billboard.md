@@ -16,6 +16,9 @@
 
 
 ## Quantum Security
+  * "NIST Releases First 3 Finalized Post-Quantum Encryption Standards", NIST (Aug. 2024)
+    https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards
+    Accessed: August 2024
 
   * "Impact of Quantum", SECCON 2022/Cisco
     https://www.cisco.com/c/dam/global/en_uk/products/security/seccon/sam-samuel.pdf

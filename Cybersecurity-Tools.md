@@ -2,7 +2,7 @@
 
  | Product     | Features                          | References                         |
  |-------------|-----------------------------------|--------------------------------|
- | BitWarden   | Open-source, zero-trust, audits   |  https://github.com/bitwarden  |
+ | Bitwarden   | Open-source, zero-trust, audits   |  https://github.com/bitwarden  |
  | 1Password   | Proprietary                       |                                |
  
 
@@ -14,5 +14,6 @@
   | Google Authenticator  | Proprietary             |
   | PrivacyIDEA           | Open-source             | https://github.com/privacyidea/privacyidea |
   | Secure Signin         | Proprietary             |
+  | Duo                   | Proprietary             |
   | YubiKeys              | Hardware, proprietary.  | https://www.yubico.com/  |
  

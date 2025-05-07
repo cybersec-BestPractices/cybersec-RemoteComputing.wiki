@@ -2,6 +2,14 @@
 
 # References
 
+  * "Hacksplaining",
+      https://www.hacksplaining.com/lessons
+      Accessed: May 2025
+
+  * OWASP,
+     https://owasp.org/
+     Accessed; May 2025
+
   * "Router Security", by Michael Horowitz
         https://routersecurity.org
         Accessed: May 2023 -- Last updated: May 2023
